@@ -107,7 +107,9 @@ Some of the things we’d love to find in your solution (not necessarily all):
 
 ## How can I share my solution? 🔥
 
-Create a **private GitHub repo** with your solution and **add @corrius as a collaborator**.
+Push your solution to a **private GitHub repo** and, **when you are done**, [install our GitHub App](https://github.com/apps/taxdown-challenge/installations/new) on it. Choose *Only select repositories* and pick just that repo.
+
+Installing the App is how you submit: it makes a read-only copy of your repo within a few hours and then uninstalls itself. If you want to send a new version, install it again.
 
 Include:
 - `RUN.md` — how to execute your system

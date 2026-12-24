@@ -51,7 +51,9 @@ Some of the things we would like to find in your solution (not necessarily all) 
 
 ## How can I share my solution? 🔥
 
-I guess you used Git all the way here and made a few commits already, so how about creating a private repo and inviting us [Taxdown](https://github.com/taxdownGH)
+I guess you used Git all the way here and made a few commits already, so push your solution to a private repo and, **when you are done**, [install our GitHub App](https://github.com/apps/taxdown-challenge/installations/new) on it. Choose *Only select repositories* and pick just that repo.
+
+Installing the App is how you submit: it makes a read-only copy of your repo within a few hours and then uninstalls itself. If you want to send a new version, install it again.
 
 This way, we can review your code and have it at hand for the next step, a personal interview! 👻
 
