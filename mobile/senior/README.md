@@ -122,9 +122,7 @@ Easy and simple no? **So we are done!** 🚀!
 
 ## How can I share my solution?
 
-I guess you used Git all the way here and made a few commits already, so push your solution to a private repo and, **when you are done**, [install our GitHub App](https://github.com/apps/taxdown-challenge/installations/new) on it. Choose *Only select repositories* and pick just that repo.
-
-Installing the App is how you submit: it makes a read-only copy of your repo within a few hours and then uninstalls itself. If you want to send a new version, install it again.
+I guess you used Git all the way here and made a few commits already, so push your solution to a private repo and, **when you are done**, install our GitHub App on it. Installing the App is how you submit. [Follow these two steps](../../SUBMIT.md).
 
 This way, we can review your code and have it at hand for the next step, a personal interview! 👻
 

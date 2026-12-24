@@ -26,4 +26,4 @@ Do you want to know more, why not take the challenge! :video_game:
 
 ### You want to take on the challenge?
 
-Feel free to tackle the challenge in a private repo! Each one explains how to send us your solution.
+Feel free to tackle the challenge in a private repo! When you are done, [this is how you submit it](SUBMIT.md).

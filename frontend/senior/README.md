@@ -127,9 +127,7 @@ Puedes usar datos mockeados, localStorage, o implementar una API simple. Como re
 - **Sé pragmático**: No over-engineering, pero tampoco shortcuts que comprometan calidad
 
 ## Entrega
-Sube tu solución a un repositorio privado y, **cuando la hayas terminado**, [instala nuestra GitHub App](https://github.com/apps/taxdown-challenge/installations/new) en él. Elige *Only select repositories* y marca solo ese repositorio.
-
-Instalar la App equivale a entregar: en unas horas hace una copia de solo lectura del repositorio y se desinstala sola. Si quieres enviar una versión nueva, vuelve a instalarla.
+Sube tu solución a un repositorio privado y, **cuando la hayas terminado**, instala nuestra GitHub App en él. Instalar la App equivale a entregar. [Sigue estos dos pasos](../../SUBMIT.md).
 
 ---
 
