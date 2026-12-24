@@ -107,7 +107,7 @@ Some of the things we’d love to find in your solution (not necessarily all):
 
 ## How can I share my solution? 🔥
 
-Create a **private GitHub repo** with your solution and **add @corrius as a collaborator**.
+Push your solution to a **private GitHub repo** and, **when you are done**, install our GitHub App on it. Installing the App is how you submit. [Follow these two steps](../SUBMIT.md).
 
 Include:
 - `RUN.md` — how to execute your system

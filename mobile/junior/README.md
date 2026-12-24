@@ -114,7 +114,7 @@ Easy and simple no? **So we are done!** 🚀!
 
 ## How can I share my solution?
 
-I guess you used Git all the way here and made a few commits already, so how about creating a private repo and inviting us [Carlos Difilippo](https://github.com/cadifilippo)
+I guess you used Git all the way here and made a few commits already, so push your solution to a private repo and, **when you are done**, install our GitHub App on it. Installing the App is how you submit. [Follow these two steps](../../SUBMIT.md).
 
 This way, we can review your code and have it at hand for the next step, a personal interview! 👻
 

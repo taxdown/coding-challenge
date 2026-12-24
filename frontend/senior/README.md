@@ -127,7 +127,7 @@ Puedes usar datos mockeados, localStorage, o implementar una API simple. Como re
 - **Sé pragmático**: No over-engineering, pero tampoco shortcuts que comprometan calidad
 
 ## Entrega
-Comparte tu repositorio privado con [nuestro usuario de Github](https://github.com/taxdownGH) para la revisión.
+Sube tu solución a un repositorio privado y, **cuando la hayas terminado**, instala nuestra GitHub App en él. Instalar la App equivale a entregar. [Sigue estos dos pasos](../../SUBMIT.md).
 
 ---
 
